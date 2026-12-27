@@ -1,4 +1,5 @@
 import { Link, useParams } from "react-router";
+import GenresNav from "../components/GenresNav.jsx";
 import MovieList from "../components/MovieList.jsx";
 
 function GenrePage({ movies }) {
@@ -21,6 +22,8 @@ function GenrePage({ movies }) {
 
   return (
     <>
+      <GenresNav movies={movies} />
+
       <section className="page__intro">
         <h1>{name}</h1>
         <p>{countText} בז'אנר הזה</p>
